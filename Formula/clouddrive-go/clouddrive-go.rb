@@ -1,31 +1,47 @@
 class ClouddriveGo < Formula
   desc "Command-line interface for CloudDrive"
   homepage "https://github.com/northsea4/clouddrive-go"
-  version "0.6.6"
+  version "0.6.8"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.6/clouddrive-go_v0.6.6_darwin_arm64.tar.gz"
-      sha256 "8e9969900c2fbb740469f56417ad7e839ecff31664cf442f87ce3624f4f6931f"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.8/clouddrive-go_v0.6.8_darwin_arm64.tar.gz"
+      sha256 "13ec7e4e780c1f3d0eb715d7c31287054649c6877883ff696617d47e79e4a67a"
     else
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.6/clouddrive-go_v0.6.6_darwin_amd64.tar.gz"
-      sha256 "633a6a578a6b4d1e8790ed19b9efd245a3f100d8c9a7e565f2f5a168e37aa92e"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.8/clouddrive-go_v0.6.8_darwin_amd64.tar.gz"
+      sha256 "5c7bfb53004de9817de1cdc64590f500bdad1f8c42e6f78c84edffd6e1d533a8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.6/clouddrive-go_v0.6.6_linux_arm64.tar.gz"
-      sha256 "6dbcfdea31490af3e96954870870f0743b889f3c77e3161050bf9923da2bf240"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.8/clouddrive-go_v0.6.8_linux_arm64.tar.gz"
+      sha256 "d4937d169a361b32f6a0a049811e3bde54d9d143107ebd97d9caeb3060302d7f"
     else
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.6/clouddrive-go_v0.6.6_linux_amd64.tar.gz"
-      sha256 "d9424702462dcef1c6543b2016d120b9d17ce9cb351d4d106d0f3ef7278ed40d"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.8/clouddrive-go_v0.6.8_linux_amd64.tar.gz"
+      sha256 "9135f4bd48b09198a3b0aef5e22a92e5705de824db93543a6566f633f8e98332"
     end
   end
 
   def install
     bin.install "clouddrive-go"
+  end
+
+  def caveats
+    <<~EOS
+      clouddrive-go 已安装完成。
+
+      可执行文件:
+        #{opt_bin}/clouddrive-go
+
+      查看帮助:
+        clouddrive-go --help
+        clouddrive-go [command] --help
+
+      默认配置位置:
+        ~/.clouddrive-go/config.toml
+    EOS
   end
 
   test do
