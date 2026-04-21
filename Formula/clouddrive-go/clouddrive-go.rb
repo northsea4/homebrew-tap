@@ -1,26 +1,26 @@
 class ClouddriveGo < Formula
   desc "Command-line interface for CloudDrive"
   homepage "https://github.com/northsea4/clouddrive-go"
-  version "0.6.26"
+  version "0.6.29"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.26/clouddrive-go_v0.6.26_darwin_arm64.tar.gz"
-      sha256 "372fd3d7e7c759987d5197e5e565a28155dd48d0170372f1caa804022342f3bb"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.29/clouddrive-go_v0.6.29_darwin_arm64.tar.gz"
+      sha256 "ff6341ac6bad89b4c2cb3f5086dd2e7530c7f72db53e01f0759bafba9bf1e7ca"
     else
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.26/clouddrive-go_v0.6.26_darwin_amd64.tar.gz"
-      sha256 "7b2f5121aa7a1486ebda0b8ac9009c6c4280c52aff7276304dddb15c44768233"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.29/clouddrive-go_v0.6.29_darwin_amd64.tar.gz"
+      sha256 "78c94c7432e14d42c7f2fc646b6690245c451a560abf376c8c391f8e54c15897"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.26/clouddrive-go_v0.6.26_linux_arm64.tar.gz"
-      sha256 "ca673cc92077af9717ff9fc951d95dd9b713de9092041e2c0d994f4632556b09"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.29/clouddrive-go_v0.6.29_linux_arm64.tar.gz"
+      sha256 "08d5d4503e550e77dd7324331c7a6e014895b3d5c9e0b91288edfb588d486720"
     else
-      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.26/clouddrive-go_v0.6.26_linux_amd64.tar.gz"
-      sha256 "8957ba096ab4d5ec7c3905dd0ac38d3c23864584d34bd7aa86ad87938ffe5cea"
+      url "https://github.com/northsea4/clouddrive-go/releases/download/v0.6.29/clouddrive-go_v0.6.29_linux_amd64.tar.gz"
+      sha256 "9c84315e805db8804affbe0e33ed03ea2f6e0b8b57547fa79216b30a37b7995d"
     end
   end
 
