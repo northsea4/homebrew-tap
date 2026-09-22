@@ -1,26 +1,26 @@
 class Cdgo < Formula
   desc "Command-line interface for CloudDrive"
   homepage "https://github.com/northsea4/cdgo"
-  version "0.8.7"
+  version "0.8.8"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/cdgo/releases/download/v0.8.7/cdgo_v0.8.7_darwin_arm64.tar.gz"
-      sha256 "fcd30f08d1895dd7e3a31a58936a0a6559f46d6a3130107e6dad0ae48e1c6de3"
+      url "https://github.com/northsea4/cdgo/releases/download/v0.8.8/cdgo_v0.8.8_darwin_arm64.tar.gz"
+      sha256 "e5dd802d10560bb9c265fb61e63662d5e1c7c3e7b45ec4915b3145b6f99e6e91"
     else
-      url "https://github.com/northsea4/cdgo/releases/download/v0.8.7/cdgo_v0.8.7_darwin_amd64.tar.gz"
-      sha256 "dcf6c4c6ea736a2d8f6e4a3414214e9eb8bf8fe21dea10c3082593aec2d56e8f"
+      url "https://github.com/northsea4/cdgo/releases/download/v0.8.8/cdgo_v0.8.8_darwin_amd64.tar.gz"
+      sha256 "c69411c686b3e07cf887ebf020987ff55331401a0ccfc940e64ebf078fa7b709"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/northsea4/cdgo/releases/download/v0.8.7/cdgo_v0.8.7_linux_arm64.tar.gz"
-      sha256 "2e244b74da378256b04559931887610e1f0a9e909a06a5fccce10170d21e69d3"
+      url "https://github.com/northsea4/cdgo/releases/download/v0.8.8/cdgo_v0.8.8_linux_arm64.tar.gz"
+      sha256 "fee61f057e022099f8a53c61f49c4b66161589829071f51d9b10a71e2563117b"
     else
-      url "https://github.com/northsea4/cdgo/releases/download/v0.8.7/cdgo_v0.8.7_linux_amd64.tar.gz"
-      sha256 "e604ef7dbbbd2d8ed8f4499218384ca010b382a19728f58ad28d971a7224fa9c"
+      url "https://github.com/northsea4/cdgo/releases/download/v0.8.8/cdgo_v0.8.8_linux_amd64.tar.gz"
+      sha256 "1a55c5ef949a762821c6fb0aab16f07fa0ea5623efb11e688ece23baa4d57e05"
     end
   end
 
